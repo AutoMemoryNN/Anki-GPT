@@ -135,7 +135,7 @@
                                 "selector": {
                                     "kind": "enum"
                                 },
-                                "formats": ["PascalCase"]
+                                "formats": ["PascalCase", "CONSTANT_CASE", "camelCase", "snake_case"]
                             },
                             {
                                 "selector": {
@@ -147,7 +147,7 @@
                                 "selector": {
                                     "kind": "variable"
                                 },
-                                "formats": ["camelCase", "PascalCase", "CONSTANT_CASE"]
+                                "formats": ["camelCase", "PascalCase", "CONSTANT_CASE", "snake_case"]
                             },
                             {
                                 "selector": {
