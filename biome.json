@@ -16,10 +16,7 @@
             "**/*.mjs",
             "**/*.cjs",
             "!**/node_modules/**",
-            "!**/package.json",
             "!**/vite.config.{js,ts}",
-            "!**/remix.config.{js,ts}",
-            "!**/tailwind.config.{js,ts}",
             "!vite.config.ts"
         ]
     },
