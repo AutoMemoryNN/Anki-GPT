@@ -1,9 +1,16 @@
 import { Button } from '@heroui/button';
-import type { MetaFunction } from '@remix-run/node';
+import type { LoaderFunctionArgs, MetaFunction } from '@remix-run/node';
+
+import { getMongoClient } from '@mongo-service';
 
 export const meta: MetaFunction = () => {
     return [{ title: 'New Remix App' }, { name: 'description', content: 'Welcome to Remix!' }];
 };
+
+export function loader({ request }: LoaderFunctionArgs) {
+    const client = getMongoClient();
+    return {};
+}
 
 export default function Index() {
     return (

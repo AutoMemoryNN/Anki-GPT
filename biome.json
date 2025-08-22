@@ -111,7 +111,7 @@
                 "useNamingConvention": {
                     "level": "error",
                     "options": {
-                        "strictCase": true,
+                        "strictCase": false,
                         "conventions": [
                             {
                                 "selector": {
